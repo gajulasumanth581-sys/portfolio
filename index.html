@@ -1,0 +1,1712 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)http://127.0.0.1:5500/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sumanth Gajula | Developer &amp; AI Automation Enthusiast</title>
+
+<link href="./index_files/css2" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg: #050816;
+    --card: rgba(15,25,50,.75);
+    --text: #f5f7ff;
+    --muted: #9aa9c5;
+    --blue: #168cff;
+    --cyan: #00d5ff;
+    --border: rgba(80,150,255,.22);
+}
+
+body.light {
+    --bg: #edf4ff;
+    --card: rgba(255,255,255,.85);
+    --text: #101b35;
+    --muted: #53627c;
+    --border: rgba(30,100,200,.2);
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Inter, sans-serif;
+    overflow-x: hidden;
+    transition: .4s;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* BACKGROUND */
+
+.background {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    overflow: hidden;
+}
+
+.orb {
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    filter: blur(110px);
+    opacity: .25;
+    background: #006dff;
+    animation: float 9s infinite alternate;
+}
+
+.orb.one {
+    top: 5%;
+    left: -150px;
+}
+
+.orb.two {
+    bottom: 0;
+    right: -120px;
+    background: #00d5ff;
+}
+
+@keyframes float {
+    to {
+        transform: translate(100px,80px) scale(1.2);
+    }
+}
+
+/* NAVIGATION */
+
+nav {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 100;
+    background: rgba(5,8,22,.8);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.logo span {
+    color: var(--blue);
+}
+
+.nav-links {
+    display: flex;
+    gap: 23px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: var(--muted);
+    font-size: 12px;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--cyan);
+}
+
+.theme {
+    padding: 10px 13px;
+    background: var(--card);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.menu {
+    display: none;
+    background: none;
+    color: var(--text);
+    border: none;
+    font-size: 25px;
+}
+
+/* GENERAL */
+
+section {
+    padding: 110px 9%;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.heading h2 {
+    font-size: clamp(30px,5vw,44px);
+    font-weight: 900;
+}
+
+.heading h2 span {
+    color: var(--blue);
+}
+
+.heading p {
+    color: var(--muted);
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.gradient {
+    background: linear-gradient(90deg,#168cff,#00e1ff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding-top: 140px;
+}
+
+.hero-content {
+    flex: 1;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.tag {
+    display: inline-block;
+    padding: 11px 17px;
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    color: var(--cyan);
+    background: var(--card);
+    font-size: 11px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(42px,6vw,75px);
+    line-height: 1.13;
+    font-weight: 900;
+    letter-spacing: -3px;
+}
+
+.hero h3 {
+    margin: 23px 0;
+    font-size: 20px;
+    color: var(--muted);
+}
+
+.hero p {
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 14px;
+    max-width: 540px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 23px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    border: 1px solid var(--blue);
+    transition: .4s;
+}
+
+.primary {
+    background: linear-gradient(120deg,#087cff,#00caff);
+    color: white;
+    box-shadow: 0 8px 30px rgba(0,120,255,.3);
+}
+
+.secondary {
+    color: var(--text);
+    background: var(--card);
+}
+
+.btn:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 35px rgba(0,130,255,.4);
+}
+
+/* 3D PROFILE */
+
+.hero-visual {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    perspective: 1000px;
+}
+
+.profile {
+    width: 320px;
+    height: 380px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform .2s;
+}
+
+.profile-card {
+    height: 100%;
+    border-radius: 30px;
+    border: 1px solid rgba(0,180,255,.5);
+    background: linear-gradient(145deg,rgba(15,60,120,.7),rgba(5,10,30,.95));
+    box-shadow: 0 30px 80px rgba(0,110,255,.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    transform: rotateY(-10deg) rotateX(5deg);
+}
+
+/* PROFILE PHOTO */
+
+.avatar {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    border: 3px solid var(--cyan);
+    display: block;
+    box-shadow: 0 0 50px rgba(0,150,255,.5);
+    object-fit: cover;
+    object-position: center;
+    transform: translateZ(65px);
+}
+
+.profile-card h2 {
+    margin-top: 25px;
+    font-size: 22px;
+    transform: translateZ(45px);
+}
+
+.profile-card p {
+    color: #9acbff;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+.floating {
+    position: absolute;
+    padding: 14px 18px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    backdrop-filter: blur(15px);
+    font-size: 12px;
+    animation: updown 4s infinite ease-in-out;
+}
+
+.floating.one {
+    top: 30px;
+    right: -40px;
+}
+
+.floating.two {
+    bottom: 35px;
+    left: -40px;
+    animation-delay: -2s;
+}
+
+@keyframes updown {
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.glass {
+    padding: 32px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    backdrop-filter: blur(15px);
+    transition: .4s;
+}
+
+.glass:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(0,110,255,.13);
+}
+
+.glass h3 {
+    font-size: 22px;
+    margin-bottom: 17px;
+}
+
+.glass p {
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 13px;
+}
+
+.info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.info div {
+    padding: 15px;
+    background: rgba(0,130,255,.08);
+    border-radius: 12px;
+}
+
+.info small {
+    display: block;
+    color: var(--muted);
+    margin-bottom: 7px;
+}
+
+.info strong {
+    font-size: 12px;
+}
+
+/* SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.skill {
+    padding: 30px 20px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    text-align: center;
+    transition: .4s;
+}
+
+.skill:hover {
+    transform: perspective(800px) rotateX(8deg) rotateY(-8deg) translateY(-10px);
+    border-color: var(--cyan);
+    box-shadow: 0 20px 40px rgba(0,120,255,.17);
+}
+
+.skill .icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.skill h3 {
+    font-size: 16px;
+}
+
+.skill p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+/* AI AUTOMATION */
+
+.ai-section {
+    background: linear-gradient(120deg,rgba(0,100,255,.07),transparent);
+}
+
+.ai-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.ai-card {
+    padding: 35px;
+    border: 1px solid var(--border);
+    border-radius: 23px;
+    background: var(--card);
+    transition: .4s;
+}
+
+.ai-card:hover {
+    transform: translateY(-9px);
+    border-color: var(--cyan);
+}
+
+.ai-icon {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.ai-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.ai-card p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.9;
+}
+
+.ai-list {
+    margin-top: 20px;
+    list-style: none;
+}
+
+.ai-list li {
+    padding: 10px 0;
+    color: var(--muted);
+    font-size: 13px;
+    border-bottom: 1px solid var(--border);
+}
+
+.ai-list li::before {
+    content: "✦ ";
+    color: var(--cyan);
+}
+
+/* WORKFLOW */
+
+.workflow {
+    margin-top: 30px;
+    padding: 30px;
+    background: rgba(0,100,255,.07);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    text-align: center;
+}
+
+.workflow h3 {
+    margin-bottom: 25px;
+}
+
+.workflow-nodes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.node {
+    padding: 15px 20px;
+    background: var(--card);
+    border: 1px solid var(--blue);
+    border-radius: 12px;
+    font-size: 12px;
+    color: var(--cyan);
+}
+
+.arrow {
+    color: var(--blue);
+    font-size: 20px;
+}
+
+/* PROJECTS */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 25px;
+}
+
+.project {
+    border-radius: 23px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    background: var(--card);
+    transition: .4s;
+    display: block;
+}
+
+.project:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 25px 55px rgba(0,120,255,.18);
+    border-color: var(--cyan);
+}
+
+.project-top {
+    height: 190px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 70px;
+    background: linear-gradient(135deg,#052c68,#07132b);
+}
+
+.project-content {
+    padding: 27px;
+}
+
+.project-content h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.project-content p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.tech {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+}
+
+.tech span {
+    background: rgba(0,130,255,.12);
+    color: var(--cyan);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 7px 12px;
+    font-size: 11px;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--cyan);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* FREELANCING */
+
+.freelance-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.service {
+    padding: 30px 23px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    transition: .4s;
+}
+
+.service:hover {
+    transform: translateY(-10px);
+    border-color: var(--cyan);
+}
+
+.service .icon {
+    font-size: 36px;
+    margin-bottom: 18px;
+}
+
+.service h3 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.service p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* STARTUP */
+
+.startup-box {
+    padding: 45px;
+    border: 1px solid var(--border);
+    border-radius: 25px;
+    background: linear-gradient(120deg,rgba(0,100,255,.15),rgba(0,200,255,.04));
+}
+
+.startup-box h3 {
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.startup-box > p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.startup-ideas {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.idea {
+    padding: 22px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    background: var(--card);
+}
+
+.idea h4 {
+    margin-bottom: 10px;
+    color: var(--cyan);
+}
+
+.idea p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* CERTIFICATES */
+
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.cert {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 30px;
+    transition: .4s;
+}
+
+.cert:hover {
+    transform: translateY(-10px);
+    border-color: var(--cyan);
+}
+
+.cert .icon {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.cert h3 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.cert p {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* CONTACT */
+
+.contact-box {
+    max-width: 750px;
+    margin: auto;
+    padding: 45px 30px;
+    border: 1px solid var(--border);
+    border-radius: 25px;
+    background: var(--card);
+    text-align: center;
+}
+
+.contact-box h3 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.contact-box p {
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.socials {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+}
+
+.socials a {
+    border: 1px solid var(--border);
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.socials a:hover {
+    background: var(--blue);
+    color: white;
+    transform: translateY(-5px);
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* SCROLL REVEAL */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: .8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px) {
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+}
+
+@media(max-width:850px) {
+    nav {
+        padding: 18px 6%;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 5%;
+        width: 90%;
+        padding: 25px;
+        background: var(--bg);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        flex-direction: column;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 150px;
+    }
+
+    .hero p {
+        margin: auto;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        margin-top: 25px;
+    }
+
+    .about-grid, .ai-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .freelance-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:550px) {
+    section {
+        padding: 85px 6%;
+    }
+
+    .profile {
+        width: 260px;
+        height: 330px;
+    }
+
+    .floating.one {
+        right: -15px;
+    }
+
+    .floating.two {
+        left: -15px;
+    }
+
+    .skills-grid,
+    .projects-grid,
+    .cert-grid,
+    .freelance-grid,
+    .startup-ideas {
+        grid-template-columns: 1fr;
+    }
+
+    .info {
+        grid-template-columns: 1fr;
+    }
+
+    .startup-box {
+        padding: 28px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="background">
+    <div class="orb one"></div>
+    <div class="orb two"></div>
+</div>
+
+<!-- NAVBAR -->
+
+<nav>
+    <div class="logo">SUMANTH<span>.</span></div>
+
+    <div class="nav-links" id="navLinks">
+        <a href="http://127.0.0.1:5500/index.html#home">Home</a>
+        <a href="http://127.0.0.1:5500/index.html#about">About</a>
+        <a href="http://127.0.0.1:5500/index.html#skills">Skills</a>
+        <a href="http://127.0.0.1:5500/index.html#automation">AI Automation</a>
+        <a href="http://127.0.0.1:5500/index.html#projects">Projects</a>
+        <a href="http://127.0.0.1:5500/index.html#freelance">Freelance</a>
+        <a href="http://127.0.0.1:5500/index.html#startup">Startup</a>
+        <a href="http://127.0.0.1:5500/index.html#contact">Contact</a>
+        <button class="theme" onclick="toggleTheme()">☀ / ☾</button>
+    </div>
+
+    <button class="menu" onclick="toggleMenu()">☰</button>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="tag">✦ WELCOME TO MY DIGITAL WORLD</span>
+
+        <h1>
+            Hi, I'm<br>
+            <span class="gradient">Sumanth Gajula</span>
+        </h1>
+
+        <h3>
+            I'm a <span style="color:#168cff" id="typing">Fu</span>
+        </h3>
+
+        <p>
+            A Computer Science student specializing in AI and
+            Machine Learning, passionate about web development,
+            AI automation, freelancing and building innovative
+            startup ideas.
+
+            I love turning creative ideas into useful digital products.
+        </p>
+
+        <div class="buttons">
+            <a href="http://127.0.0.1:5500/index.html#projects" class="btn primary">Explore My Work ↗</a>
+            <a href="http://127.0.0.1:5500/index.html#contact" class="btn secondary">Let's Connect</a>
+        </div>
+
+    </div>
+
+    <div class="hero-visual">
+
+        <div class="profile" id="profile" style="transform: rotateX(0deg) rotateY(0deg);">
+
+            <div class="profile-card">
+
+                <!-- YOUR GOOGLE DRIVE PHOTO REPLACES SG -->
+
+                <img class="avatar" src="./index_files/profile.jpg" alt="Sumanth Gajula profile photo">
+
+                <h2>SUMANTH GAJULA</h2>
+                <p>DEVELOPER | AI ENTHUSIAST</p>
+
+            </div>
+
+            <div class="floating one">🤖 AI Automation</div>
+            <div class="floating two">🚀 Future Founder</div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <div class="heading reveal show">
+        <h2>About <span>Me</span></h2>
+        <p>My journey, interests and ambitions.</p>
+    </div>
+
+    <div class="about-grid reveal show">
+
+        <div class="glass">
+            <h3>Who Am I? 👨‍💻</h3>
+
+            <p>
+                Hello! I'm Venkata Sumanth Gajula, a B.Tech
+                Computer Science student with an AIML
+                specialization at Lovely Professional University.
+
+                I'm interested in developing websites, exploring
+                artificial intelligence and creating automation
+                systems that make everyday tasks easier.
+
+                Alongside academics, I'm exploring freelancing,
+                entrepreneurship and startup opportunities.
+
+                My long-term ambition is to become an AI/ML
+                Engineer and build technology-driven products.
+            </p>
+        </div>
+
+        <div class="glass">
+            <h3>Personal Information</h3>
+
+            <div class="info">
+
+                <div>
+                    <small>Name</small>
+                    <strong>Sumanth Gajula</strong>
+                </div>
+
+                <div>
+                    <small>Education</small>
+                    <strong>B.Tech CSE (AIML)</strong>
+                </div>
+
+                <div>
+                    <small>University</small>
+                    <strong>LPU, Punjab</strong>
+                </div>
+
+                <div>
+                    <small>Interest</small>
+                    <strong>AI &amp; Technology</strong>
+                </div>
+
+                <div>
+                    <small>Career Goal</small>
+                    <strong>AI/ML Engineer</strong>
+                </div>
+
+                <div>
+                    <small>Entrepreneurship</small>
+                    <strong>Startup Enthusiast</strong>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <div class="heading reveal show">
+        <h2>My <span>Skills</span></h2>
+        <p>Technologies and tools I'm learning and exploring.</p>
+    </div>
+
+    <div class="skills-grid reveal show">
+
+        <div class="skill">
+            <div class="icon">🐍</div>
+            <h3>Python</h3>
+            <p>Programming and problem solving</p>
+        </div>
+
+        <div class="skill">
+            <div class="icon">🌐</div>
+            <h3>HTML</h3>
+            <p>Web structure</p>
+        </div>
+
+        <div class="skill">
+            <div class="icon">🎨</div>
+            <h3>CSS</h3>
+            <p>UI design and animations</p>
+        </div>
+
+        <div class="skill">
+            <div class="icon">⚡</div>
+            <h3>JavaScript</h3>
+            <p>Interactive websites</p>
+        </div>
+
+        <div class="skill">
+            <div class="icon">🐙</div>
+            <h3>Git &amp; GitHub</h3>
+            <p>Version control</p>
+        </div>
+
+        <div class="skill">
+            <div class="icon">💻</div>
+            <h3>VS Code</h3>
+            <p>Development tools</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- AI AUTOMATION -->
+
+<section class="ai-section" id="automation">
+
+    <div class="heading reveal show">
+        <h2>AI <span>Automation</span></h2>
+        <p>Exploring the future of intelligent workflows.</p>
+    </div>
+
+    <div class="ai-grid reveal show">
+
+        <div class="ai-card">
+            <div class="ai-icon">🤖</div>
+
+            <h3>AI Automation with n8n</h3>
+
+            <p>
+                I'm currently learning AI automation using n8n,
+                a visual workflow automation platform.
+
+                My interest is in connecting AI models, APIs
+                and applications to create intelligent systems
+                that reduce repetitive manual work.
+            </p>
+
+            <ul class="ai-list">
+                <li>Visual workflow building</li>
+                <li>Triggers and automation nodes</li>
+                <li>API integration concepts</li>
+                <li>AI-powered workflows</li>
+                <li>AI agent fundamentals</li>
+                <li>Business process automation</li>
+            </ul>
+
+            <a href="https://n8n.io/" target="_blank" class="project-link">Explore n8n ↗</a>
+        </div>
+
+        <div class="ai-card">
+            <div class="ai-icon">⚙️</div>
+
+            <h3>What I Want to Build</h3>
+
+            <p>
+                My goal is to develop useful automation solutions
+                for individuals, creators and small businesses.
+            </p>
+
+            <ul class="ai-list">
+                <li>Automated email management</li>
+                <li>AI-powered customer support</li>
+                <li>Lead collection and management</li>
+                <li>Automated content workflows</li>
+                <li>Personal productivity assistants</li>
+                <li>Business task automation</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="workflow reveal show">
+
+        <h3>How an AI Automation Workflow Works</h3>
+
+        <div class="workflow-nodes">
+
+            <div class="node">⚡ Trigger</div>
+            <span class="arrow">→</span>
+            <div class="node">🔗 API / Data</div>
+            <span class="arrow">→</span>
+            <div class="node">🤖 AI Model</div>
+            <span class="arrow">→</span>
+            <div class="node">📩 Action</div>
+
+        </div>
+
+        <p style="color:var(--muted);font-size:12px;margin-top:22px">
+            An example workflow concept using n8n.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <div class="heading reveal show">
+        <h2>My <span>Projects</span></h2>
+        <p>My development journey through practical projects.</p>
+    </div>
+
+    <div class="projects-grid reveal show">
+
+        <a href="https://bloodbanksyst.netlify.app/" target="_blank" rel="noopener noreferrer" class="project">
+
+            <div class="project-top">🩸</div>
+
+            <div class="project-content">
+
+                <h3>Blood Bank Management System</h3>
+
+                <p>
+                    A web-based blood bank system for managing
+                    donor registration, blood groups, donation
+                    history, blood inventory and blood requests.
+                </p>
+
+                <div class="tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <span class="project-link">
+                    View Live Project ↗
+                </span>
+
+            </div>
+
+        </a>
+
+        <a href="http://127.0.0.1:5500/index.html#contact" class="project">
+
+            <div class="project-top">🌐</div>
+
+            <div class="project-content">
+
+                <h3>Personal Portfolio</h3>
+
+                <p>
+                    A modern responsive personal website
+                    featuring 3D effects, animations,
+                    projects and professional information.
+                </p>
+
+                <div class="tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <span class="project-link">Portfolio Project ↗</span>
+
+            </div>
+
+        </a>
+
+        <div class="project">
+
+            <div class="project-top">🔐</div>
+
+            <div class="project-content">
+
+                <h3>Login Page</h3>
+
+                <p>
+                    A modern login interface with a clean
+                    design and interactive user experience.
+                </p>
+
+                <div class="tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="project">
+
+            <div class="project-top">🌳</div>
+
+            <div class="project-content">
+
+                <h3>Family Tree Website</h3>
+
+                <p>
+                    A creative family tree website displaying
+                    family relationships with an attractive
+                    visual design.
+                </p>
+
+                <div class="tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>3D Design</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FREELANCING -->
+
+<section id="freelance">
+
+    <div class="heading reveal show">
+        <h2>Freelance <span>Interests</span></h2>
+        <p>Turning technical skills into useful digital solutions.</p>
+    </div>
+
+    <div class="freelance-grid reveal show">
+
+        <div class="service">
+            <div class="icon">🌐</div>
+            <h3>Website Development</h3>
+            <p>
+                Creating responsive personal portfolios,
+                landing pages and modern websites
+                for individuals and small businesses.
+            </p>
+        </div>
+
+        <div class="service">
+            <div class="icon">🎨</div>
+            <h3>UI/UX Design</h3>
+            <p>
+                Exploring clean interfaces, attractive layouts,
+                user-friendly navigation and engaging
+                digital experiences.
+            </p>
+        </div>
+
+        <div class="service">
+            <div class="icon">🤖</div>
+            <h3>AI Automation</h3>
+            <p>
+                Learning to build automated workflows
+                that connect applications, APIs
+                and AI-powered services.
+            </p>
+        </div>
+
+        <div class="service">
+            <div class="icon">📱</div>
+            <h3>Digital Solutions</h3>
+            <p>
+                Exploring useful digital tools and
+                simple web solutions for everyday
+                problems.
+            </p>
+        </div>
+
+        <div class="service">
+            <div class="icon">💡</div>
+            <h3>Creative Ideas</h3>
+            <p>
+                Brainstorming website concepts,
+                business ideas and innovative
+                technology solutions.
+            </p>
+        </div>
+
+        <div class="service">
+            <div class="icon">🤝</div>
+            <h3>Collaboration</h3>
+            <p>
+                Interested in working with developers,
+                creators and entrepreneurs to build
+                meaningful projects.
+            </p>
+        </div>
+
+    </div>
+
+    <div style="text-align:center;margin-top:35px" class="reveal show">
+
+        <p style="color:var(--muted);font-size:13px;margin-bottom:18px">
+            Interested in discussing a project or collaboration?
+        </p>
+
+        <a href="mailto:gajulasumanth581@gmail.com" class="btn primary">Let's Work Together ↗</a>
+
+    </div>
+
+</section>
+
+<!-- STARTUP IDEAS -->
+
+<section id="startup">
+
+    <div class="heading reveal show">
+        <h2>Startup <span>&amp; Innovation</span></h2>
+        <p>Thinking beyond code and exploring entrepreneurial opportunities.</p>
+    </div>
+
+    <div class="startup-box reveal show">
+
+        <h3>Ideas Today. Businesses Tomorrow. 🚀</h3>
+
+        <p>
+            I'm interested in entrepreneurship and building
+            technology-based solutions.
+
+            I want to explore real-world problems, understand
+            customer needs and develop digital products
+            that can grow into meaningful businesses.
+
+            My interests include AI-powered products,
+            automation services and innovative web applications.
+        </p>
+
+        <div class="startup-ideas">
+
+            <div class="idea">
+                <h4>01. AI SaaS Products</h4>
+                <p>
+                    Exploring AI-powered software tools
+                    that solve specific problems for
+                    students and businesses.
+                </p>
+            </div>
+
+            <div class="idea">
+                <h4>02. Automation Agency</h4>
+                <p>
+                    Exploring automated business
+                    solutions using n8n, AI models
+                    and application integrations.
+                </p>
+            </div>
+
+            <div class="idea">
+                <h4>03. Digital Platforms</h4>
+                <p>
+                    Building useful web platforms
+                    that connect people, services
+                    and opportunities.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CERTIFICATES -->
+
+<section id="certificates">
+
+    <div class="heading reveal show">
+        <h2>My <span>Certificates</span></h2>
+        <p>Learning, improving and growing every day.</p>
+    </div>
+
+    <div class="cert-grid reveal">
+
+        <div class="cert">
+            <div class="icon">🏆</div>
+            <h3>Python Programming</h3>
+            <p>AI For Techies</p>
+        </div>
+
+        <div class="cert">
+            <div class="icon">🌐</div>
+            <h3>HTML Certificate</h3>
+            <p>Simplilearn</p>
+        </div>
+
+        <div class="cert">
+            <div class="icon">🎨</div>
+            <h3>CSS Certificate</h3>
+            <p>Simplilearn</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <div class="heading reveal">
+        <h2>Let's <span>Connect</span></h2>
+        <p>Have an idea, project or opportunity? Let's talk.</p>
+    </div>
+
+    <div class="contact-box reveal">
+
+        <h3>Let's Build Something Amazing 🚀</h3>
+
+        <p>
+            I'm interested in connecting with developers,
+            freelancers, entrepreneurs and technology enthusiasts.
+
+            Let's share ideas, collaborate and create something valuable.
+        </p>
+
+        <a href="mailto:gajulasumanth581@gmail.com" class="btn primary">
+           Send Me an Email ↗
+        </a>
+
+        <div class="socials">
+
+            <a href="https://github.com/gajulasumanth581-sys" target="_blank" rel="noopener noreferrer">
+               GitHub ↗
+            </a>
+
+            <a href="https://www.linkedin.com/in/sumanth-gajula-889ba7425/" target="_blank" rel="noopener noreferrer">
+               LinkedIn ↗
+            </a>
+
+            <!-- INSTAGRAM LINK ADDED -->
+
+            <a href="https://www.instagram.com/demon__sumanth/?hl=en" target="_blank" rel="noopener noreferrer">
+               Instagram ↗
+            </a>
+
+            <a href="mailto:gajulasumanth581@gmail.com">
+               Email ↗
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>Designed &amp; Developed with 💙 by Sumanth Gajula</p>
+
+    <p style="margin-top:10px">
+        CSE | AI/ML | Web Development | AI Automation
+    </p>
+
+    <p style="margin-top:10px">
+        © 2026 All Rights Reserved.
+    </p>
+
+</footer>
+
+<script>
+
+// MOBILE MENU
+
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+}
+
+// CLOSE MOBILE MENU
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        document.getElementById("navLinks").classList.remove("active");
+    });
+});
+
+// DARK AND LIGHT MODE
+
+function toggleTheme() {
+    document.body.classList.toggle("light");
+}
+
+// TYPING ANIMATION
+
+const words = [
+    "CSE Student",
+    "Web Developer",
+    "AI Automation Enthusiast",
+    "Freelancer",
+    "Future Entrepreneur"
+];
+
+let wordIndex = 0;
+let charIndex = 0;
+let deleting = false;
+
+function typeEffect() {
+
+    let current = words[wordIndex];
+
+    document.getElementById("typing").textContent =
+        current.substring(0,charIndex);
+
+    if (!deleting) {
+
+        charIndex++;
+
+        if (charIndex > current.length) {
+            deleting = true;
+            setTimeout(typeEffect,1000);
+            return;
+        }
+
+    } else {
+
+        charIndex--;
+
+        if (charIndex < 0) {
+            deleting = false;
+            wordIndex = (wordIndex + 1) % words.length;
+            charIndex = 0;
+        }
+
+    }
+
+    setTimeout(typeEffect,deleting ? 50 : 100);
+}
+
+typeEffect();
+
+// SCROLL REVEAL
+
+const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+            observer.unobserve(entry.target);
+        }
+
+    });
+
+},{threshold:0.12});
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+
+// 3D MOUSE MOVEMENT
+
+const profile = document.getElementById("profile");
+
+profile.addEventListener("mousemove",event => {
+
+    const rect = profile.getBoundingClientRect();
+
+    const x = event.clientX - rect.left;
+    const y = event.clientY - rect.top;
+
+    const rotateY = (x / rect.width - 0.5) * 25;
+    const rotateX = (0.5 - y / rect.height) * 25;
+
+    profile.style.transform =
+        `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+
+});
+
+profile.addEventListener("mouseleave",() => {
+
+    profile.style.transform = "rotateX(0) rotateY(0)";
+
+});
+
+</script>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>
